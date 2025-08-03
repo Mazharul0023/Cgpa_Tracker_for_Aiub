@@ -1,0 +1,5 @@
+Course Name,Type,Credit,Marks,Grade,Point
+ds,1,3,80,B+,3.50
+math,1,3,80,B+,3.50
+Semester GPA,3.50
+Updated CGPA,2.57
